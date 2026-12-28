@@ -16,7 +16,7 @@ Which bottleneck in the loan processing process wastes the most time and cost, a
 - Microsoft Power BI
 - Excel / CSV
 - Python
-- 
+  
 ## Project Methodology
 1. Current State Analysis
 2. Bottleneck Identification
@@ -40,6 +40,7 @@ Potential time saving: 19.87 hours per application
 ## Project Files
 - Power BI Dashboard
 - SQL Queries
+- Python File
 - Loan Applications Dataset
 - Loan Stage History Dataset
 
