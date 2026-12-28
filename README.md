@@ -1,5 +1,5 @@
 # Loan-Processing-Audit-and-Operational-Analysis
-Operational Efficiency Audit using SQL and Power B
+Operational Efficiency Audit using SQL,Python and PowerBI
 
 ## Business Problem
 Which bottleneck in the loan processing process wastes the most time and cost, and what improvements are required to achieve a 20% reduction in processing time?
@@ -15,7 +15,8 @@ Which bottleneck in the loan processing process wastes the most time and cost, a
 - SQL
 - Microsoft Power BI
 - Excel / CSV
-
+- Python
+- 
 ## Project Methodology
 1. Current State Analysis
 2. Bottleneck Identification
